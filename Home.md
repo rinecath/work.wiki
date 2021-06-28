@@ -1,5 +1,5 @@
 # DAY 1 - HTML 
 
-Today I am sleepy.
+Today I learned about HTML and github. 
 
 [homepage](https://rinecath.github.io/work/)
