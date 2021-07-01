@@ -1,1 +1,1 @@
-Today I learned about materialized CSS. Here is a link to my [dashboard](https://rincath.github.io/work/dash.html)
+Today I learned about materialized CSS. Here is a link to my [dashboard](https://rinecath.github.io/work/dash.html)
