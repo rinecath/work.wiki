@@ -9,4 +9,4 @@ Today I learned,
 6. document.getElementById()
 9.innerHTML
 
-Here is a link to my [jstest.html](https://rinecath.githut.io/work/jstest.html) 
+Here is a link to my [jstest.html](https://rinecath.github.io/work/jstest.html) 
