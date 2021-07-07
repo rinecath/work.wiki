@@ -1,3 +1,3 @@
 Today we learned how to create maps using Leaflet
 
-[Dashboard](https://github.com/rinecath/work/dash.html)
+[Dashboard](https://rinecath.github.io/work/dash.html)
